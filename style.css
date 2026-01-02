@@ -1,0 +1,79 @@
+/* Configuration générale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px; /* Largeur type mobile */
+    text-align: center;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #8B0000; /* Rouge bordeaux */
+}
+
+h1 { font-size: 2.5rem; margin-bottom: 30px; }
+h2 { font-size: 2rem; margin-top: 40px; }
+
+/* Images */
+.main-img, .mid-img {
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+/* Structure du menu */
+.menu-section {
+    margin-bottom: 30px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.item-desc {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.price {
+    color: #8B0000;
+    font-weight: bold;
+}
+
+/* Bouton */
+.btn-reserve {
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    padding: 15px 0;
+    width: 100%;
+    font-size: 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-reserve:hover {
+    background-color: #a00000;
+}
